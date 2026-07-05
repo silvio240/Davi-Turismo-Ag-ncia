@@ -1,0 +1,1368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta name="google-site-verification" content="GcU2TPHjnAHxBHFRTYE0OB9-n1erYOeYw3_9HKCD3J8" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Davi Ecoturismo - Passeios inesquecíveis nos Lençóis Maranhenses. Lagoa Bonita, Lagoa Azul, Atins, Caburé e muito mais. Reserve agora!" />
+  <meta name="keywords" content="Lençóis Maranhenses, passeios, ecoturismo, Barreirinhas, lagoa bonita, lagoa azul, atins" />
+  <meta name="author" content="Davi Ecoturismo" />
+  <title>Davi Ecoturismo — Lençóis Maranhenses</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== CURSOR PERSONALIZADO ========== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ========== LOADER ========== -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <img src="logo sem fundo.png" alt="Davi Ecoturismo" />
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Preparando sua aventura...</p>
+    </div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <img src="logo sem fundo.png" alt="Davi Ecoturismo" />
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" class="nav-link">Início</a></li>
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        <li><a href="#passeios" class="nav-link">Passeios</a></li>
+        <li><a href="#galeria" class="nav-link">Galeria</a></li>
+        <li><a href="#avaliacoes" class="nav-link">Avaliações</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+        <li><a href="#reserva" class="nav-link btn-nav">Reservar</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <video class="hero-video" autoplay muted loop playsinline poster="">
+        <source src="vídeo de fundo do site.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <!-- Partículas flutuantes -->
+    <div class="hero-particles" id="heroParticles"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-star"></i>
+        <span>+5 Anos de Experiência</span>
+        <i class="fas fa-star"></i>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-line-1">Transformando</span>
+        <em class="hero-line-2">passeios</em>
+        <span class="hero-line-3">em memórias</span>
+        <strong class="hero-line-4">inesquecíveis</strong>
+      </h1>
+      <p class="hero-subtitle">
+        Conforto, segurança e experiências únicas nos <br />
+        <strong>Lençóis Maranhenses</strong>
+      </p>
+      <div class="hero-actions">
+        <a href="#reserva" class="btn btn-primary">
+          <span>Reservar Agora</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="https://wa.me/55889888745468" target="_blank" class="btn btn-whatsapp">
+          <i class="fab fa-whatsapp"></i>
+          <span>Falar no WhatsApp</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong class="counter" data-target="500">0</strong><span>+</span>
+          <p>Clientes Felizes</p>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-stat">
+          <strong class="counter" data-target="7">0</strong><span></span>
+          <p>Destinos Exclusivos</p>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-stat">
+          <strong class="counter" data-target="5">0</strong><span>+</span>
+          <p>Anos de Experiência</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Role para explorar</span>
+    </div>
+  </section>
+
+  <!-- ========== SOBRE ========== -->
+  <section class="sobre" id="sobre">
+    <div class="sobre-bg-shape"></div>
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-visual" data-aos="fade-right">
+          <div class="sobre-img-main">
+            <img src="logo sem fundo.png" alt="Lençóis Maranhences" loading="lazy" />
+            <div class="sobre-img-badge">
+              <i class="fas fa-award"></i>
+              <span>Agência <br />Certificada</span>
+            </div>
+          </div>
+          <div class="sobre-img-secondary">
+            <img src="imagem 30.jpg" alt="Passeio nas Lagoas" loading="lazy" />
+          </div>
+          <div class="sobre-experience-card">
+            <strong>+5</strong>
+            <span>anos<br />de experiência</span>
+          </div>
+        </div>
+
+        <div class="sobre-content" data-aos="fade-left">
+          <div class="section-label">Nossa História</div>
+          <h2 class="section-title">Uma agência que <em>cuida</em> de cada detalhe da sua viagem</h2>
+          <div class="sobre-text">
+            <p>Na nossa agência de turismo, cada viagem é planejada para proporcionar <strong>conforto, segurança</strong> e experiências inesquecíveis. Trabalhamos há mais de 5 anos realizando passeios pelos encantos dos Lençóis Maranhenses, sempre com compromisso, responsabilidade e dedicação.</p>
+            <p>Conquistamos a confiança de turistas de várias regiões do Brasil através de um <strong>atendimento humanizado</strong> e experiências únicas. Não oferecemos apenas passeios, mas momentos especiais.</p>
+          </div>
+          <a href="#passeios" class="btn btn-outline">Conhecer os Passeios <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Diferenciais -->
+      <div class="diferenciais-grid">
+        <div class="diferencial-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="diferencial-icon"><i class="fas fa-heart"></i></div>
+          <h4>Atendimento Humanizado</h4>
+          <p>Cada cliente é tratado com atenção e respeito únicos</p>
+        </div>
+        <div class="diferencial-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="diferencial-icon"><i class="fas fa-user-tie"></i></div>
+          <h4>Guias Preparados</h4>
+          <p>Profissionais experientes que conhecem cada detalhe</p>
+        </div>
+        <div class="diferencial-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="diferencial-icon"><i class="fas fa-car"></i></div>
+          <h4>Transporte Confortável</h4>
+          <p>Veículos modernos e seguros para sua tranquilidade</p>
+        </div>
+        <div class="diferencial-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="diferencial-icon"><i class="fas fa-shield-alt"></i></div>
+          <h4>Passeios Seguros</h4>
+          <p>Sua segurança é nossa prioridade em cada etapa</p>
+        </div>
+        <div class="diferencial-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="diferencial-icon"><i class="fas fa-clock"></i></div>
+          <h4>Pontualidade</h4>
+          <p>Respeitamos seu tempo com compromisso total</p>
+        </div>
+        <div class="diferencial-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="diferencial-icon"><i class="fas fa-bolt"></i></div>
+          <h4>Atendimento Rápido</h4>
+          <p>Respostas ágeis para tirar todas suas dúvidas</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PASSEIOS ========== -->
+  <section class="passeios" id="passeios">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label">Nossos Roteiros</div>
+        <h2 class="section-title">Escolha sua <em>aventura</em> perfeita</h2>
+        <p class="section-desc">Selecione um ou mais passeios. O valor total é calculado automaticamente.</p>
+      </div>
+
+      <!-- Seleção total flutuante -->
+      <div class="selection-bar" id="selectionBar">
+        <div class="selection-info">
+          <i class="fas fa-map-marked-alt"></i>
+          <span id="selectionCount">0 passeios selecionados</span>
+        </div>
+        <div class="selection-total">
+          Total: <strong id="selectionTotal">R$ 0</strong>
+        </div>
+        <a href="#reserva" class="btn btn-primary btn-sm">
+          <span>Ver Reserva</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="passeios-grid">
+
+        <!-- Card 1: Lagoa Bonita -->
+        <div class="passeio-card" data-passeio="Lagoa Bonita" data-preco="130" data-aos="fade-up" data-aos-delay="0">
+          <div class="passeio-img">
+            <img src="lagoa-bonita-5.jpg" alt="Lagoa Bonita" loading="lazy" />
+            <div class="passeio-overlay"></div>
+            <div class="passeio-price">R$ 130</div>
+            <div class="passeio-badge"><i class="fas fa-sun"></i> Pôr do Sol</div>
+          </div>
+          <div class="passeio-body">
+            <h3>Lagoa Bonita</h3>
+            <p>Saída da pousada entre 14h20 e 14h40 em veículo 4x4 rumo a uma das paisagens mais bonitas dos Lençóis Maranhenses.
+
+Chegada entre 15h30 e 16h00 para aproveitar as lagoas cristalinas, caminhar pelas dunas e admirar a vista incrível do alto da famosa escadaria da Lagoa Bonita.
+
+O grande destaque do passeio é o maravilhoso pôr do sol nos Lençóis Maranhenses, proporcionando fotos e momentos inesquecíveis.
+
+Retorno às 18h00, com chegada em Barreirinhas por volta das 19h30.</p>
+            <div class="passeio-info">
+              <span><i class="fas fa-clock"></i> Tarde</span>
+              <span><i class="fas fa-map-marker-alt"></i> Parque Nacional</span>
+            </div>
+          </div>
+          <button class="btn-select-passeio" onclick="togglePasseio(this)">
+            <i class="fas fa-plus"></i>
+            <span>Selecionar Passeio</span>
+          </button>
+        </div>
+
+        <!-- Card 2: Lagoa Azul -->
+        <div class="passeio-card" data-passeio="Lagoa Azul" data-preco="130" data-aos="fade-up" data-aos-delay="100">
+          <div class="passeio-img">
+            <img src="lagoa-azul1.jpg" alt="Lagoa Azul" loading="lazy" />
+            <div class="passeio-overlay"></div>
+            <div class="passeio-price">R$ 130</div>
+            <div class="passeio-badge"><i class="fas fa-water"></i> Manhã</div>
+          </div>
+          <div class="passeio-body">
+            <h3>Lagoa Azul</h3>
+            <p>Saída entre 08h20 e 08h40 diretamente da sua pousada, em veículo 4x4, rumo a um dos lugares mais famosos dos Lençóis Maranhenses.
+
+Chegada por volta das 10h00 para aproveitar as lindas lagoas de águas cristalinas, caminhar pelas dunas e tirar fotos incríveis em um cenário paradisíaco. A Lagoa Azul é uma das lagoas mais visitadas e fotografadas da região, perfeita para relaxar e viver momentos inesquecíveis.
+
+O passeio conta com acompanhamento de guia e várias paradas para banho e contemplação da paisagem.
+
+Retorno ao meio-dia, chegando em Barreirinhas após uma manhã cheia de aventura e beleza natural.</p>
+            <div class="passeio-info">
+              <span><i class="fas fa-clock"></i> Manhã</span>
+              <span><i class="fas fa-map-marker-alt"></i> Parque Nacional</span>
+            </div>
+          </div>
+          <button class="btn-select-passeio" onclick="togglePasseio(this)">
+            <i class="fas fa-plus"></i>
+            <span>Selecionar Passeio</span>
+          </button>
+        </div>
+
+        <!-- Card 3: Duas Lagoas -->
+        <div class="passeio-card destaque" data-passeio="Duas Lagoas (Azul + Bonita)" data-preco="250" data-aos="fade-up" data-aos-delay="200">
+          <div class="passeio-img">
+            <img src="duas lagoas passeio.jpg" alt="Duas Lagoas" loading="lazy" />
+            <div class="passeio-overlay"></div>
+            <div class="passeio-price">R$ 250</div>
+            <div class="passeio-badge popular"><i class="fas fa-fire"></i> Mais Popular</div>
+          </div>
+          <div class="passeio-body">
+            <h3>Duas Lagoas</h3>
+            <p>Saída entre 08h20 e 08h40 diretamente da pousada, em veículo 4x4, para um passeio completo pelos Lençóis Maranhenses, visitando dois dos circuitos mais famosos da região: Lagoa Azul e Lagoa Bonita.
+
+Durante o passeio, você aproveita lagoas cristalinas, lindas dunas, paisagens incríveis e várias paradas para banho e fotos. O roteiro também inclui parada para almoço em restaurante dentro do parque, tornando a experiência ainda mais confortável e especial.
+
+O grande destaque do passeio é o incrível pôr do sol na Lagoa Bonita, proporcionando uma vista inesquecível dos Lençóis Maranhenses.
+
+Retorno após o pôr do sol, com chegada em Barreirinhas por volta das 19h30.</p>
+            <div class="passeio-info">
+              <span><i class="fas fa-clock"></i> Dia inteiro</span>
+              <span><i class="fas fa-utensils"></i> Almoço incluso</span>
+            </div>
+          </div>
+          <button class="btn-select-passeio" onclick="togglePasseio(this)">
+            <i class="fas fa-plus"></i>
+            <span>Selecionar Passeio</span>
+          </button>
+        </div>
+
+        <!-- Card 4: Atins -->
+        <div class="passeio-card" data-passeio="Atins" data-preco="190" data-aos="fade-up" data-aos-delay="300">
+          <div class="passeio-img">
+            <img src="atins passeio.jpg" alt="Atins" loading="lazy" />
+            <div class="passeio-overlay"></div>
+            <div class="passeio-price">R$ 190</div>
+            <div class="passeio-badge"><i class="fas fa-umbrella-beach"></i> Praia</div>
+          </div>
+          <div class="passeio-body">
+            <h3>Atins</h3>
+            <p>Saída entre 08h20 e 08h40 diretamente da pousada, em veículo 4x4, para um passeio inesquecível pelos Lençóis Maranhenses.
+
+O roteiro inclui visita às lagoas cristalinas, praia deserta, lindas paisagens naturais e parada para almoço em Atins, uma charmosa vila conhecida por sua tranquilidade e beleza única.
+
+Um passeio completo para quem deseja viver experiências incríveis, relaxar em meio à natureza e conhecer um verdadeiro paraíso isolado do mundo.
+
+Retorno com chegada em Barreirinhas por volta das 17h00.</p>
+            <div class="passeio-info">
+              <span><i class="fas fa-clock"></i> Dia inteiro</span>
+              <span><i class="fas fa-waves"></i> Praia + Lagoas</span>
+            </div>
+          </div>
+          <button class="btn-select-passeio" onclick="togglePasseio(this)">
+            <i class="fas fa-plus"></i>
+            <span>Selecionar Passeio</span>
+          </button>
+        </div>
+
+        <!-- Card 5: Caburé -->
+        <div class="passeio-card" data-passeio="Caburé" data-preco="130" data-aos="fade-up" data-aos-delay="400">
+          <div class="passeio-img">
+            <img src="caburé passeio.jpg" alt="Caburé" loading="lazy" />
+            <div class="passeio-overlay"></div>
+            <div class="passeio-price">R$ 130</div>
+            <div class="passeio-badge"><i class="fas fa-ship"></i> Barco</div>
+          </div>
+          <div class="passeio-body">
+            <h3>Caburé</h3>
+            <p>Saída entre 08h20 e 08h40 diretamente da pousada para um passeio paradisíaco pelos Lençóis Maranhenses.
+
+O roteiro leva até a famosa vila de Caburé, cercada por natureza exuberante, dunas, praias e belas paisagens. Durante o passeio, você poderá conhecer o encontro do rio com o mar, relaxar em redes dentro d’água, aproveitar a culinária local e viver experiências únicas em um dos lugares mais encantadores da região.
+
+Um passeio perfeito para quem busca tranquilidade, aventura e contato com a natureza em um cenário inesquecível.</p>
+            <div class="passeio-info">
+              <span><i class="fas fa-clock"></i> Meio período</span>
+              <span><i class="fas fa-fish"></i> Rio + Mar</span>
+            </div>
+          </div>
+          <button class="btn-select-passeio" onclick="togglePasseio(this)">
+            <i class="fas fa-plus"></i>
+            <span>Selecionar Passeio</span>
+          </button>
+        </div>
+
+        <!-- Card 6: Santo Amaro -->
+        <div class="passeio-card" data-passeio="Santo Amaro" data-preco="270" data-aos="fade-up" data-aos-delay="500">
+          <div class="passeio-img">
+            <img src="santo amaro passeio.jpg" alt="Santo Amaro" loading="lazy" />
+            <div class="passeio-overlay"></div>
+            <div class="passeio-price">R$ 270</div>
+            <div class="passeio-badge premium"><i class="fas fa-crown"></i> Premium</div>
+          </div>
+          <div class="passeio-body">
+            <h3>Santo Amaro</h3>
+            <p>Saída de Barreirinhas entre 08h30 e 09h30, com deslocamento em van por 96 km de estrada asfaltada, levando cerca de 1h30 até Santo Amaro.
+Na chegada, ocorre a troca de veículo para 4x4 modelo jardineira, utilizado no percurso pelas dunas e lagoas do parque, com paradas para banho.
+O retorno
+acontece após apreciar o pôr do sol nas dunas da região de
+Betânia, com chegada prevista em Barreirinhas por volta das 20h.</p>
+            <div class="passeio-info">
+              <span><i class="fas fa-clock"></i> Dia completo</span>
+              <span><i class="fas fa-mountain"></i> Aventura total</span>
+            </div>
+          </div>
+          <button class="btn-select-passeio" onclick="togglePasseio(this)">
+            <i class="fas fa-plus"></i>
+            <span>Selecionar Passeio</span>
+          </button>
+        </div>
+
+        <!-- Card 7: Boia Cross -->
+        <div class="passeio-card" data-passeio="Boia Cross" data-preco="100" data-aos="fade-up" data-aos-delay="600">
+          <div class="passeio-img">
+            <img src="boia cross passeio.jpeg" alt="Boia Cross" loading="lazy" />
+            <div class="passeio-overlay"></div>
+            <div class="passeio-price">R$ 100</div>
+            <div class="passeio-badge adventure"><i class="fas fa-tint"></i> Aventura</div>
+          </div>
+          <div class="passeio-body">
+            <h3>Boia Cross</h3>
+            <p>Viva uma aventura cheia de diversão no Rio Formiga, um dos rios mais famosos da região dos Parque Nacional dos Lençóis Maranhenses.
+
+O passeio de Boia Cross é feito em boias infláveis, descendo pelas águas calmas e cristalinas do rio em meio à natureza. A experiência dura cerca de 1 hora, passando por paisagens encantadoras e trechos cercados pela vegetação nativa.
+
+Durante o percurso, os visitantes podem aproveitar as águas refrescantes, tirar belas fotos e curtir momentos de aventura e relaxamento. O passeio conta com acompanhamento de guia, garantindo mais segurança e tranquilidade durante toda a experiência. Ideal para quem busca diversão e contato com a natureza nos Lençóis Maranhenses.</p>
+            <div class="passeio-info">
+              <span><i class="fas fa-clock"></i> ~1 hora</span>
+              <span><i class="fas fa-swimmer"></i> Rio Formiga</span>
+            </div>
+          </div>
+          <button class="btn-select-passeio" onclick="togglePasseio(this)">
+            <i class="fas fa-plus"></i>
+            <span>Selecionar Passeio</span>
+          </button>
+        </div>
+
+                <!-- Card 8: Trekking / Travessia -->
+        <div class="passeio-card" data-passeio="Trekking / Travessia" data-preco="valor a negociar" data-aos="fade-up" data-aos-delay="600">
+          <div class="passeio-img">
+            <img src="imagem do treking 8.jpeg" alt="Trekking / Travessia" loading="lazy" />
+            <div class="passeio-overlay"></div>
+            <div class="passeio-price">valo a negociar</div>
+            <div class="passeio-badge adventure"><i class="fas fa-tint"></i> Aventura</div>
+          </div>
+          <div class="passeio-body">
+            <h3>Trekking / Travessia</h3>
+            <p>Uma experiência única no coração do Parque Nacional dos Lençóis Maranhenses, perfeita para quem busca aventura e contato com a natureza.
+
+A travessia dura de 3 a 5 dias, com caminhadas entre dunas e lagoas cristalinas, passando pelas áreas mais preservadas do parque. Durante o percurso, os visitantes aproveitam paisagens incríveis, pores do sol inesquecíveis e noites de céu estrelado.
+
+O roteiro também inclui hospedagem em casas de moradores locais, proporcionando uma vivência simples, acolhedora e cheia de cultura. Durante toda a caminhada, o guia acompanha o grupo, garantindo segurança e compartilhando curiosidades sobre os Lençóis Maranhenses.</p>
+            <div class="passeio-info">
+              <span><i class="fas fa-clock"></i> 3 a 5 dias</span>
+              <span><i class="fas fa-swimmer"></i> Lençóis Maranhences</span>
+            </div>
+          </div>
+          <button class="btn-select-passeio" onclick="togglePasseio(this)">
+            <i class="fas fa-plus"></i>
+            <span>Selecionar Passeio</span>
+          </button>
+        </div>
+
+                <!-- Card 6: Quadriciclo (Pequenos Lençóis) -->
+        <div class="passeio-card" data-passeio="Quadriciclo (Pequenos Lençóis)" data-preco="valor a negociar" data-aos="fade-up" data-aos-delay="500">
+          <div class="passeio-img">
+            <img src="imagem do passeio de quadriciculo.jpeg" alt="Quadriciclo (Pequenos Lençóis)" loading="lazy" />
+            <div class="passeio-overlay"></div>
+            <div class="passeio-price">valor a negociar</div>
+            <div class="passeio-badge premium"><i class="fas fa-crown"></i> Premium</div>
+          </div>
+          <div class="passeio-body">
+            <h3>Quadriciclo (Pequenos Lençóis)</h3>
+            <p>O passeio é realizado em quadriciclo, com capacidade para até duas pessoas por veículo. Antes de iniciar, o guia orienta o grupo com instruções de pilotagem e segurança.
+Após todos estarem aptos, seguimos em fila em um percurso de aproximadamente 2h30 pelos Pequenos Lençóis e pela costa litorânea, até chegar à praia de Caburé.
+Chegando em Caburé, por volta das 12h, é feita uma parada para almoço (não incluso).
+Após o almoço, há tempo livre para banho de mar e rio, aproveitando esse encontro de águas em pleno paraíso.
+O retorno para Barreirinhas acontece no final da tarde, com chegada prevista por volta das 18h.</p>
+            <div class="passeio-info">
+              <span><i class="fas fa-clock"></i> Dia completo</span>
+              <span><i class="fas fa-mountain"></i> Aventura total</span>
+            </div>
+          </div>
+          <button class="btn-select-passeio" onclick="togglePasseio(this)">
+            <i class="fas fa-plus"></i>
+            <span>Selecionar Passeio</span>
+          </button>
+        </div>
+
+                <!-- Card 7: Nascer do Sol -->
+        <div class="passeio-card" data-passeio="Nascer do Sol" data-preco="valor a negociar" data-aos="fade-up" data-aos-delay="0">
+          <div class="passeio-img">
+            <img src="IMG_5404.JPG.jpeg" alt="Nascer do Sol" loading="lazy" />
+            <div class="passeio-overlay"></div>
+            <div class="passeio-price">valor a negociar</div>
+            <div class="passeio-badge"><i class="fas fa-sun"></i> Nascer do Sol</div>
+          </div>
+          <div class="passeio-body">
+            <h3>Nascer do Sol</h3>
+            <p>O passeio Nascer do Sol + Café da Manhã nos Lençóis Maranhenses é uma experiência inesquecível que começa com saída às 04:00 da manhã em veículo 4x4 rumo às dunas. Os visitantes assistem ao espetáculo do amanhecer em meio às lagoas cristalinas e às areias brancas dos Lençóis. Após o nascer do sol, é servido um delicioso café da manhã nas dunas, tornando o momento ainda mais especial. Além da paisagem incrível, o passeio oferece tranquilidade, belas fotos e um contato único com a natureza.</p>
+            <div class="passeio-info">
+              <span><i class="fas fa-clock"></i> Manhã</span>
+              <span><i class="fas fa-map-marker-alt"></i> Parque Nacional</span>
+            </div>
+          </div>
+          <button class="btn-select-passeio" onclick="togglePasseio(this)">
+            <i class="fas fa-plus"></i>
+            <span>Selecionar Passeio</span>
+          </button>
+        </div>
+
+                        <!-- Card 8:  Mirar das Estrelas -->
+        <div class="passeio-card" data-passeio=" Mirar das Estrelas" data-preco="valor a negociar" data-aos="fade-up" data-aos-delay="0">
+          <div class="passeio-img">
+            <img src="imagem 22.jpg" alt=" Mirar das Estrelas" loading="lazy" />
+            <div class="passeio-overlay"></div>
+            <div class="passeio-price">valor a negociar</div>
+            <div class="passeio-badge"><i class="fas fa-sun"></i>  Noite</div>
+          </div>
+          <div class="passeio-body">
+            <h3> Mirar das Estrelas</h3>
+            <p>O passeio Mirar das Estrelas nos Lençóis Maranhenses é uma experiência mágica e exclusiva para quem deseja contemplar o céu estrelado em meio às dunas e lagoas dos Lençóis. A aventura começa com saída entre 18h30 e 19h00, em veículo 4x4, rumo ao Parque Nacional. Durante o passeio, os visitantes vivem um momento único observando milhares de estrelas em um dos céus mais limpos e impressionantes do Brasil, além de aproveitar a tranquilidade e a beleza das dunas durante a noite.
+
+A experiência proporciona conexão com a natureza, clima relaxante e cenários perfeitos para fotos inesquecíveis. O retorno acontece entre 21h30 e 22h00, encerrando uma noite especial no coração dos Lençóis Maranhenses</p>
+            <div class="passeio-info">
+              <span><i class="fas fa-clock"></i> Noite</span>
+              <span><i class="fas fa-map-marker-alt"></i> Parque Nacional</span>
+            </div>
+          </div>
+          <button class="btn-select-passeio" onclick="togglePasseio(this)">
+            <i class="fas fa-plus"></i>
+            <span>Selecionar Passeio</span>
+          </button>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALERIA ========== -->
+  <section class="galeria" id="galeria">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label">Momentos Reais</div>
+        <h2 class="section-title">Galeria de <em>experiências</em></h2>
+        <p class="section-desc">Registros reais dos nossos passeios. Próxima memória pode ser a sua.</p>
+      </div>
+
+      <!-- Filtros da galeria -->
+      <div class="galeria-filtros" data-aos="fade-up">
+        <button class="filtro-btn active" data-filtro="todos">Todos</button>
+        <button class="filtro-btn" data-filtro="lagoas">Lagoas</button>
+        <button class="filtro-btn" data-filtro="dunas">Dunas</button>
+        <button class="filtro-btn" data-filtro="praia">Praias</button>
+        <button class="filtro-btn" data-filtro="aventura">Aventura</button>
+      </div>
+
+      <div class="galeria-grid" id="galeriaGrid">
+        <div class="galeria-item tall" data-categoria="lagoas" data-aos="fade-up">
+          <img src="imagem 1.jpg" alt="Lagoa cristalina" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Lagoa cristalina</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="dunas" data-aos="fade-up" data-aos-delay="50">
+          <img src="imagem 2.jpg" alt="Dunas douradas" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Dunas douradas</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="praia" data-aos="fade-up" data-aos-delay="100">
+          <img src="imagem 3.jpg" alt="Praia serena" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Praia serena</span>
+          </div>
+        </div>
+        <div class="galeria-item wide" data-categoria="aventura" data-aos="fade-up" data-aos-delay="150">
+          <img src="imagem 4.jpg" alt="Trilha nas areias" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Trilha nas areias</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="lagoas" data-aos="fade-up" data-aos-delay="200">
+          <img src="imagem 6.jpg" alt="Reflexo na lagoa" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Reflexo na lagoa</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="praia" data-aos="fade-up" data-aos-delay="250">
+          <img src="imagem 7.jpg" alt="Areia e mar" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Areia e mar</span>
+          </div>
+        </div>
+        <div class="galeria-item tall" data-categoria="dunas" data-aos="fade-up" data-aos-delay="300">
+          <img src="imagem 8.jpg" alt="Horizonte das dunas" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Horizonte das dunas</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="aventura" data-aos="fade-up" data-aos-delay="350">
+          <img src="imagem 9.jpg" alt="Aventura no parque" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Aventura no parque</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="lagoas" data-aos="fade-up" data-aos-delay="400">
+          <img src="imagem 10.jpg" alt="Lagoa azul" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Lagoa azul</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="praia" data-aos="fade-up" data-aos-delay="450">
+          <img src="imagem 11.jpg" alt="Mar tranquilo" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Mar tranquilo</span>
+          </div>
+        </div>
+        <div class="galeria-item wide" data-categoria="aventura" data-aos="fade-up" data-aos-delay="500">
+          <img src="imagem 13.jpg" alt="Explorando o rio" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Explorando o rio</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="dunas" data-aos="fade-up" data-aos-delay="550">
+          <img src="imagem 14.jpg" alt="Vento nas dunas" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Vento nas dunas</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="lagoas" data-aos="fade-up" data-aos-delay="600">
+          <img src="imagem 15.jpg" alt="Águas cristalinas" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Águas cristalinas</span>
+          </div>
+        </div>
+        <div class="galeria-item tall" data-categoria="praia" data-aos="fade-up" data-aos-delay="650">
+          <img src="imagem 16.jpg" alt="Pôr do sol no mar" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Pôr do sol no mar</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="aventura" data-aos="fade-up" data-aos-delay="700">
+          <img src="imagem 17.jpg" alt="Rota de quadriciclo" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Rota de quadriciclo</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="dunas" data-aos="fade-up" data-aos-delay="750">
+          <img src="imagem 18.jpg" alt="Céu aberto nas dunas" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Céu aberto nas dunas</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="lagoas" data-aos="fade-up" data-aos-delay="800">
+          <img src="imagem 19.jpg" alt="Beleza natural" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Beleza natural</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="praia" data-aos="fade-up" data-aos-delay="850">
+          <img src="imagem 20.jpg" alt="Caminhada costeira" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Caminhada costeira</span>
+          </div>
+        </div>
+        <div class="galeria-item wide" data-categoria="aventura" data-aos="fade-up" data-aos-delay="900">
+          <img src="imagem 21.jpg" alt="Passeio de lancha" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Passeio de lancha</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="dunas" data-aos="fade-up" data-aos-delay="950">
+          <img src="imagem 22.jpg" alt="Rota das dunas" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Rota das dunas</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="lagoas" data-aos="fade-up" data-aos-delay="1000">
+          <img src="imagem 23.jpg" alt="Rota das lagoas" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Rota das lagoas</span>
+          </div>
+        </div>
+        <div class="galeria-item tall" data-categoria="praia" data-aos="fade-up" data-aos-delay="1050">
+          <img src="imagem 24.jpg" alt="Aldeia de pescadores" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Aldeia de pescadores</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="aventura" data-aos="fade-up" data-aos-delay="1100">
+          <img src="imagem 25.jpg" alt="Refúgio escondido" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Refúgio escondido</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="dunas" data-aos="fade-up" data-aos-delay="1150">
+          <img src="imagem 26.jpg" alt="Escultura de areia" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Escultura de areia</span>
+          </div>
+        </div>
+        <div class="galeria-item wide" data-categoria="lagoas" data-aos="fade-up" data-aos-delay="1200">
+          <img src="imagem 27.jpg" alt="Lagoa escondida" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Lagoa escondida</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="praia" data-aos="fade-up" data-aos-delay="1250">
+          <img src="imagem 28.jpg" alt="Praia paradisíaca" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Praia paradisíaca</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="aventura" data-aos="fade-up" data-aos-delay="1300">
+          <img src="imagem 29.jpg" alt="Aventura total" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Aventura total</span>
+          </div>
+        </div>
+        <div class="galeria-item tall" data-categoria="dunas" data-aos="fade-up" data-aos-delay="1350">
+          <img src="imagem 30.jpg" alt="Trilhas nas dunas" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Trilhas nas dunas</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="lagoas" data-aos="fade-up" data-aos-delay="1400">
+          <img src="imagem 31.jpg" alt="Espelho d'água" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Espelho d'água</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="praia" data-aos="fade-up" data-aos-delay="1450">
+          <img src="imagem 32.jpg" alt="Areia branca" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Areia branca</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="aventura" data-aos="fade-up" data-aos-delay="1500">
+          <img src="imagem 33.jpg" alt="Passeio inesquecível" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Passeio inesquecível</span>
+          </div>
+        </div>
+        <div class="galeria-item wide" data-categoria="dunas" data-aos="fade-up" data-aos-delay="1550">
+          <img src="imagem 34.jpg" alt="Mares de areia" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Mares de areia</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="lagoas" data-aos="fade-up" data-aos-delay="1600">
+          <img src="imagem 35.jpg" alt="Cores da natureza" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Cores da natureza</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="praia" data-aos="fade-up" data-aos-delay="1650">
+          <img src="imagem 36.jpg" alt="Horizonte infinito" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Horizonte infinito</span>
+          </div>
+        </div>
+        <div class="galeria-item tall" data-categoria="lagoas" data-aos="fade-up" data-aos-delay="1700">
+          <img src="imagem 38.jpg" alt="Lagoa escondida" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Lagoa escondida</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="praia" data-aos="fade-up" data-aos-delay="1750">
+          <img src="imagem 39.jpg" alt="Mar de tranquilidade" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Mar de tranquilidade</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="aventura" data-aos="fade-up" data-aos-delay="1800">
+          <img src="imagem 40.jpg" alt="Passeio inesquecível" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Passeio inesquecível</span>
+          </div>
+        </div>
+
+        <!-- Novas fotos: IMG_5404 a IMG_5414 -->
+        <div class="galeria-item tall" data-categoria="lagoas" data-aos="fade-up" data-aos-delay="1850">
+          <img src="IMG_5404.JPG.jpeg" alt="Registro nos Lençóis 5404" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Lençóis — lagoas</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="dunas" data-aos="fade-up" data-aos-delay="1900">
+          <img src="IMG_5405.JPG.jpeg" alt="Registro nos Lençóis 5405" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Dunas — paisagem</span>
+          </div>
+        </div>
+        <div class="galeria-item wide" data-categoria="praia" data-aos="fade-up" data-aos-delay="1950">
+          <img src="IMG_5406.JPG.jpeg" alt="Registro nos Lençóis 5406" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Praia — cenário</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="aventura" data-aos="fade-up" data-aos-delay="2000">
+          <img src="IMG_5407.JPG.jpeg" alt="Registro nos Lençóis 5407" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Aventura — momentos</span>
+          </div>
+        </div>
+        <div class="galeria-item tall" data-categoria="lagoas" data-aos="fade-up" data-aos-delay="2050">
+          <img src="IMG_5408.JPG.jpeg" alt="Registro nos Lençóis 5408" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Lagoas — reflexos</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="dunas" data-aos="fade-up" data-aos-delay="2100">
+          <img src="IMG_5409.JPG.jpeg" alt="Registro nos Lençóis 5409" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Dunas — cores</span>
+          </div>
+        </div>
+        <div class="galeria-item wide" data-categoria="praia" data-aos="fade-up" data-aos-delay="2150">
+          <img src="IMG_5410.JPG.jpeg" alt="Registro nos Lençóis 5410" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Praia — brisa</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="aventura" data-aos="fade-up" data-aos-delay="2200">
+          <img src="IMG_5411.JPG.jpeg" alt="Registro nos Lençóis 5411" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Aventura — trilha</span>
+          </div>
+        </div>
+        <div class="galeria-item tall" data-categoria="lagoas" data-aos="fade-up" data-aos-delay="2250">
+          <img src="IMG_5412.JPG.jpeg" alt="Registro nos Lençóis 5412" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Lagoas — natureza</span>
+          </div>
+        </div>
+        <div class="galeria-item" data-categoria="dunas" data-aos="fade-up" data-aos-delay="2300">
+          <img src="IMG_5413.JPG.jpeg" alt="Registro nos Lençóis 5413" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Dunas — horizonte</span>
+          </div>
+        </div>
+        <div class="galeria-item wide" data-categoria="praia" data-aos="fade-up" data-aos-delay="2350">
+          <img src="IMG_5414.JPG.jpeg" alt="Registro nos Lençóis 5414" loading="lazy" />
+          <div class="galeria-item-overlay">
+            <button class="galeria-zoom" onclick="openLightbox(this)"><i class="fas fa-expand"></i></button>
+            <span>Praia — momentos</span>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- Vídeos -->
+      <div class="videos-section" data-aos="fade-up">
+        <h3 class="videos-title">Vídeos dos <em>Passeios</em></h3>
+        <div class="videos-grid">
+          <div class="video-item">
+            <div class="video-placeholder">
+              <img src="imagem 1.jpg" alt="Vídeo Lagoa Bonita" loading="lazy" />
+              <button class="video-play-btn" onclick="openVideo('IMG_4409.MOV')">
+                <i class="fas fa-play"></i>
+              </button>
+              <span class="video-label">Lagoa Bonita</span>
+            </div>
+          </div>
+          <div class="video-item">
+            <div class="video-placeholder">
+              <img src="imagem 2.jpg" alt="Vídeo Atins" loading="lazy" />
+              <button class="video-play-btn" onclick="openVideo('IMG_4474.MOV')">
+                <i class="fas fa-play"></i>
+              </button>
+              <span class="video-label">Atins</span>
+            </div>
+          </div>
+          <div class="video-item">
+            <div class="video-placeholder">
+              <img src="imagem 3.jpg" alt="Vídeo Boia Cross" loading="lazy" />
+              <button class="video-play-btn" onclick="openVideo('IMG_4475.MOV')">
+                <i class="fas fa-play"></i>
+              </button>
+              <span class="video-label">Boia Cross</span>
+            </div>
+          </div>
+          <div class="video-item">
+            <div class="video-placeholder">
+              <img src="imagem 4.jpg" alt="Vídeo Caburé" loading="lazy" />
+              <button class="video-play-btn" onclick="openVideo('IMG_4585.MOV')">
+                <i class="fas fa-play"></i>
+              </button>
+              <span class="video-label">Caburé</span>
+            </div>
+          </div>
+          <div class="video-item">
+            <div class="video-placeholder">
+              <img src="imagem 6.jpg" alt="Vídeo tour" loading="lazy" />
+              <button class="video-play-btn" onclick="openVideo('vídeo também.MOV')">
+                <i class="fas fa-play"></i>
+              </button>
+              <span class="video-label">Tour Completo</span>
+            </div>
+          </div>
+          <div class="video-item">
+            <div class="video-placeholder">
+              <img src="imagem 7.jpg" alt="Vídeo momentos" loading="lazy" />
+              <button class="video-play-btn" onclick="openVideo('vídeo.MOV')">
+                <i class="fas fa-play"></i>
+              </button>
+              <span class="video-label">Momentos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" onclick="closeLightbox()"><i class="fas fa-times"></i></button>
+      <button class="lightbox-prev" onclick="lightboxNav(-1)"><i class="fas fa-chevron-left"></i></button>
+      <button class="lightbox-next" onclick="lightboxNav(1)"><i class="fas fa-chevron-right"></i></button>
+      <div class="lightbox-content">
+        <img id="lightboxImg" src="" alt="" />
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal">
+      <button class="lightbox-close" onclick="closeVideo()"><i class="fas fa-times"></i></button>
+      <video id="videoPlayer" controls></video>
+    </div>
+  </section>
+
+  <!-- ========== PAGAMENTO ========== -->
+  <section class="pagamento" id="pagamento">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label">Facilidade</div>
+        <h2 class="section-title">Formas de <em>pagamento</em></h2>
+      </div>
+      <div class="pagamento-grid">
+        <div class="pagamento-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="pagamento-icon">
+            <i class="fas fa-qrcode"></i>
+          </div>
+          <h4>PIX</h4>
+          <p>Pagamento instantâneo, rápido e sem taxas para você</p>
+          <span class="pagamento-tag">Mais rápido</span>
+        </div>
+        <div class="pagamento-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="pagamento-icon">
+            <i class="fas fa-credit-card"></i>
+          </div>
+          <h4>Cartão</h4>
+          <p>Débito e crédito aceitos. Parcele no cartão com facilidade</p>
+          <span class="pagamento-tag">Parcelado</span>
+        </div>
+        <div class="pagamento-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="pagamento-icon">
+            <i class="fas fa-money-bill-wave"></i>
+          </div>
+          <h4>Dinheiro</h4>
+          <p>Pagamento em espécie no dia do passeio</p>
+          <span class="pagamento-tag">Tradicional</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FORMULÁRIO DE RESERVA ========== -->
+  <section class="reserva" id="reserva">
+    <div class="reserva-bg"></div>
+    <div class="container">
+      <div class="reserva-wrapper">
+        <div class="reserva-info" data-aos="fade-right">
+          <div class="section-label">Reserve Agora</div>
+          <h2 class="section-title">Garanta sua <em>vaga</em> hoje mesmo</h2>
+          <p>Preencha o formulário ao lado e sua mensagem será enviada diretamente para nosso WhatsApp. Respondemos em minutos!</p>
+          <div class="reserva-contacts">
+            <a href="https://wa.me/55889888745468" class="reserva-contact-item" target="_blank">
+              <div class="reserva-contact-icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>+55 98 8874-5468</span>
+              </div>
+            </a>
+            <a href="https://www.instagram.com/davi.ecoturismo/" class="reserva-contact-item" target="_blank">
+              <div class="reserva-contact-icon"><i class="fab fa-instagram"></i></div>
+              <div>
+                <strong>Instagram</strong>
+                <span>@davi.ecoturismo</span>
+              </div>
+            </a>
+            <div class="reserva-contact-item">
+              <div class="reserva-contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Localização</strong>
+                <span>Barreirinhas, MA — Brasil</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reserva-form-container" data-aos="fade-left">
+          <form class="reserva-form" id="reservaForm" novalidate>
+            <div class="form-group">
+              <label for="nome">Nome Completo *</label>
+              <div class="input-wrapper">
+                <i class="fas fa-user"></i>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="whatsapp">WhatsApp *</label>
+              <div class="input-wrapper">
+                <i class="fab fa-whatsapp"></i>
+                <input type="tel" id="whatsapp" name="whatsapp" placeholder="(99) 99999-9999" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="pessoas">Nº de Pessoas *</label>
+                <div class="input-wrapper">
+                  <i class="fas fa-users"></i>
+                  <input type="number" id="pessoas" name="pessoas" placeholder="Ex: 2" min="1" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="data">Data Desejada *</label>
+                <div class="input-wrapper">
+                  <i class="fas fa-calendar-alt"></i>
+                  <input type="date" id="data" name="data" required />
+                </div>
+              </div>
+            </div>
+
+            <!-- Passeios com checkboxes -->
+            <div class="form-group">
+              <label>Passeios Desejados *</label>
+              <div class="form-passeios-list" id="formPasseiosList">
+                <label class="form-passeio-check">
+                  <input type="checkbox" name="passeios_form" value="Lagoa Bonita — R$130" />
+                  <span class="check-custom"></span>
+                  <span>Lagoa Bonita — R$ 130</span>
+                </label>
+                <label class="form-passeio-check">
+                  <input type="checkbox" name="passeios_form" value="Lagoa Azul — R$130" />
+                  <span class="check-custom"></span>
+                  <span>Lagoa Azul — R$ 130</span>
+                </label>
+                <label class="form-passeio-check">
+                  <input type="checkbox" name="passeios_form" value="Duas Lagoas (Azul + Bonita) — Consultar" />
+                  <span class="check-custom"></span>
+                  <span>Duas Lagoas — R$ 250</span>
+                </label>
+                <label class="form-passeio-check">
+                  <input type="checkbox" name="passeios_form" value="Atins — R$190" />
+                  <span class="check-custom"></span>
+                  <span>Atins — R$ 190</span>
+                </label>
+                <label class="form-passeio-check">
+                  <input type="checkbox" name="passeios_form" value="Caburé — R$130" />
+                  <span class="check-custom"></span>
+                  <span>Caburé — R$ 130</span>
+                </label>
+                <label class="form-passeio-check">
+                  <input type="checkbox" name="passeios_form" value="Santo Amaro — R$270" />
+                  <span class="check-custom"></span>
+                  <span>Santo Amaro — R$ 270</span>
+                </label>
+                <label class="form-passeio-check">
+                  <input type="checkbox" name="passeios_form" value="Boia Cross — R$100" />
+                  <span class="check-custom"></span>
+                  <span>Boia Cross — R$ 100</span>
+                </label>
+                <label class="form-passeio-check">
+                  <input type="checkbox" name="passeios_form" value="Trekking / Travessia — valor a negociar" />
+                  <span class="check-custom"></span>
+                  <span>Trekking / Travessia — valor a negociar</span>
+                </label>
+                 <label class="form-passeio-check">
+                  <input type="checkbox" name="passeios_form" value="Quadriciclo (Pequenos Lençóis) — valor a negociar" />
+                  <span class="check-custom"></span>
+                  <span>Quadriciclo (Pequenos Lençóis) — valor a negociar</span>
+                </label>
+                 <label class="form-passeio-check">
+                  <input type="checkbox" name="passeios_form" value="Nascer do Sol — valor a negociar" />
+                  <span class="check-custom"></span>
+                  <span>Nascer do Sol — valor a negociar</span>
+                </label>
+                <label class="form-passeio-check">
+                  <input type="checkbox" name="passeios_form" value="Mirar das Estrelas — valor a negociar" />
+                  <span class="check-custom"></span>
+                  <span>Mirar das Estrelas — valor a negociar</span>
+                </label>
+              </div>
+              <p class="form-passeios-hint"><i class="fas fa-info-circle"></i> Os passeios selecionados nos cards acima também aparecem aqui automaticamente.</p>
+            </div>
+
+            <div class="form-group">
+              <label for="obs">Observações / Dúvidas</label>
+              <div class="input-wrapper textarea-wrapper">
+                <i class="fas fa-comment-alt"></i>
+                <textarea id="obs" name="obs" placeholder="Alguma observação especial, dúvida ou pedido?" rows="3"></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp btn-full">
+              <i class="fab fa-whatsapp"></i>
+              <span>Enviar Reserva pelo WhatsApp</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label">Dúvidas Frequentes</div>
+        <h2 class="section-title">Perguntas <em>frequentes</em></h2>
+      </div>
+      <div class="faq-list" data-aos="fade-up">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Preciso agendar com antecedência?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Sim, recomendamos agendar com pelo menos 1 dia de antecedência para garantir sua vaga, especialmente em alta temporada. Entre em contato pelo WhatsApp e confirmamos a disponibilidade rapidamente.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>O transporte busca na pousada?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Nosso serviço inclui busca diretamente na sua pousada em Barreirinhas. Informe o endereço ao reservar e iremos até você no horário combinado.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Os passeios incluem guia?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Todos os passeios contam com guias experientes que conhecem cada detalhe dos Lençóis Maranhenses, garantindo uma experiência completa, segura e enriquecedora.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Qual o melhor horário para os passeios?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Depende do passeio. A Lagoa Azul é melhor pela manhã (saída às 08h). Já a Lagoa Bonita é incrível à tarde para ver o pôr do sol (saída às 14h). Os passeios de dia inteiro aproveitam o máximo da natureza.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Pode parcelar no cartão?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Aceitamos cartão de crédito e débito. Para parcelamento, entre em contato pelo WhatsApp para combinarmos as condições. Também aceitamos PIX e dinheiro em espécie.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Crianças pagam o mesmo valor?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Crianças até 5 anos não pagam. De 6 a 12 anos há desconto especial. Acima de 12 anos paga valor integral. Entre em contato para mais informações sobre valores específicos por faixa etária.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AVALIAÇÕES ========== -->
+  <section class="avaliacoes" id="avaliacoes">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label">O que dizem sobre nós</div>
+        <h2 class="section-title">Avaliações de quem <em>viveu</em> a experiência</h2>
+      </div>
+      <div class="avaliacoes-track-wrapper">
+        <div class="avaliacoes-track" id="avaliacoesTrack">
+          <div class="avaliacao-card">
+            <div class="avaliacao-stars">★★★★★</div>
+            <p>"Experiência incrível! O guia foi super atencioso e o passeio na Lagoa Bonita foi o pôr do sol mais lindo que já vi na vida. Recomendo de olhos fechados!"</p>
+            <div class="avaliacao-author">
+              <div class="avaliacao-avatar">MF</div>
+              <div>
+                <strong>Maria Fernanda</strong>
+                <span>São Paulo, SP</span>
+              </div>
+            </div>
+          </div>
+          <div class="avaliacao-card">
+            <div class="avaliacao-stars">★★★★★</div>
+            <p>"Fomos para Atins e foi simplesmente perfeito. Transporte confortável, guia experiente e paisagens surreais. A melhor viagem da minha vida, sem dúvida!"</p>
+            <div class="avaliacao-author">
+              <div class="avaliacao-avatar">RS</div>
+              <div>
+                <strong>Rafael Santos</strong>
+                <span>Belo Horizonte, MG</span>
+              </div>
+            </div>
+          </div>
+          <div class="avaliacao-card">
+            <div class="avaliacao-stars">★★★★★</div>
+            <p>"O Boia Cross no Rio Formiga foi a maior adrenalina da viagem! A equipe passou muita segurança. Super indico para famílias. Já quero voltar!"</p>
+            <div class="avaliacao-author">
+              <div class="avaliacao-avatar">JL</div>
+              <div>
+                <strong>Juliana Lima</strong>
+                <span>Rio de Janeiro, RJ</span>
+              </div>
+            </div>
+          </div>
+          <div class="avaliacao-card">
+            <div class="avaliacao-stars">★★★★★</div>
+            <p>"Fizemos as Duas Lagoas e foi de longe o melhor passeio da nossa estadia. Almoço delicioso dentro do parque, lagoas cristalinas. Perfeição total!"</p>
+            <div class="avaliacao-author">
+              <div class="avaliacao-avatar">CA</div>
+              <div>
+                <strong>Carlos Andrade</strong>
+                <span>Brasília, DF</span>
+              </div>
+            </div>
+          </div>
+          <div class="avaliacao-card">
+            <div class="avaliacao-stars">★★★★★</div>
+            <p>"Atendimento impecável desde a reserva até o retorno. Foram pontuais, simpáticos e tornaram nossa lua de mel ainda mais especial. Obrigada, Davi Ecoturismo!"</p>
+            <div class="avaliacao-author">
+              <div class="avaliacao-avatar">AP</div>
+              <div>
+                <strong>Amanda &amp; Pedro</strong>
+                <span>Fortaleza, CE</span>
+              </div>
+            </div>
+          </div>
+          <div class="avaliacao-card">
+            <div class="avaliacao-stars">★★★★★</div>
+            <p>"Santo Amaro foi uma experiência transformadora. As lagoas são de outro mundo! O guia conhece cada canto e tornou tudo ainda mais especial. 10/10!"</p>
+            <div class="avaliacao-author">
+              <div class="avaliacao-avatar">TM</div>
+              <div>
+                <strong>Thiago Moreira</strong>
+                <span>Recife, PE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="avaliacoes-controls">
+        <button class="aval-btn" id="avalPrev"><i class="fas fa-chevron-left"></i></button>
+        <div class="aval-dots" id="avalDots"></div>
+        <button class="aval-btn" id="avalNext"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RODAPÉ ========== -->
+  <footer class="footer" id="contato">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="logo sem fundo.png" alt="Davi Ecoturismo" class="footer-logo" />
+            <p>Transformando passeios em memórias inesquecíveis nos Lençóis Maranhenses há mais de 5 anos.</p>
+            <div class="footer-social">
+              <a href="https://www.instagram.com/davi.ecoturismo/" target="_blank" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="https://wa.me/55889888745468" target="_blank" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+          <div class="footer-links-col">
+            <h5>Navegação</h5>
+            <ul>
+              <li><a href="#inicio">Início</a></li>
+              <li><a href="#sobre">Sobre Nós</a></li>
+              <li><a href="#passeios">Passeios</a></li>
+              <li><a href="#galeria">Galeria</a></li>
+              <li><a href="#reserva">Reservar</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h5>Passeios</h5>
+            <ul>
+              <li><a href="#passeios">Lagoa Bonita</a></li>
+              <li><a href="#passeios">Lagoa Azul</a></li>
+              <li><a href="#passeios">Atins</a></li>
+              <li><a href="#passeios">Caburé</a></li>
+              <li><a href="#passeios">Santo Amaro</a></li>
+              <li><a href="#passeios">Boia Cross</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact-col">
+            <h5>Contato</h5>
+            <div class="footer-contact-item">
+              <i class="fab fa-whatsapp"></i>
+              <a href="https://wa.me/55889888745468" target="_blank">+55 98 8874-5468</a>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fab fa-instagram"></i>
+              <a href="https://www.instagram.com/davi.ecoturismo/" target="_blank">@davi.ecoturismo</a>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Barreirinhas, Maranhão — Brasil</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Davi Ecoturismo. Todos os direitos reservados.</p>
+        <p>Feito com <i class="fas fa-heart" style="color:#e74c3c"></i> em Barreirinhas, MA</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== BOTÃO FLUTUANTE WHATSAPP ========== -->
+  <a href="https://wa.me/55889888745468?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20passeios." target="_blank" class="whatsapp-float" id="whatsappFloat" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">Fale Conosco!</span>
+    <div class="whatsapp-pulse"></div>
+  </a>
+
+  <!-- ========== BACK TO TOP ========== -->
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
